@@ -1,0 +1,126 @@
+{
+  "top_increase_churn_likelihood": [
+    {
+      "feature": "cat__Contract_Month-to-month",
+      "importance": 1.1655424933999874
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "importance": 0.9883800860935649
+    },
+    {
+      "feature": "cat__OnlineSecurity_No",
+      "importance": 0.9105086230452856
+    },
+    {
+      "feature": "cat__TechSupport_No",
+      "importance": 0.8442059674557506
+    },
+    {
+      "feature": "cat__OnlineBackup_No",
+      "importance": 0.7143530232827907
+    },
+    {
+      "feature": "cat__Dependents_No",
+      "importance": 0.6730263724771771
+    },
+    {
+      "feature": "cat__Partner_No",
+      "importance": 0.6391583615830537
+    },
+    {
+      "feature": "cat__DeviceProtection_No",
+      "importance": 0.6205368279771567
+    },
+    {
+      "feature": "cat__InternetService_Fiber optic",
+      "importance": 0.5511430195047226
+    },
+    {
+      "feature": "cat__PaperlessBilling_Yes",
+      "importance": 0.4334498335210319
+    },
+    {
+      "feature": "cat__StreamingTV_Yes",
+      "importance": 0.2014692340530423
+    },
+    {
+      "feature": "cat__StreamingMovies_Yes",
+      "importance": 0.17647408241224857
+    },
+    {
+      "feature": "num__SeniorCitizen",
+      "importance": 0.13855867856598786
+    },
+    {
+      "feature": "cat__PhoneService_No",
+      "importance": 0.09999454698857867
+    },
+    {
+      "feature": "cat__MultipleLines_No phone service",
+      "importance": 0.09999454698857867
+    }
+  ],
+  "top_decrease_churn_likelihood": [
+    {
+      "feature": "num__tenure",
+      "importance": -1.2943759952118292
+    },
+    {
+      "feature": "cat__Contract_Two year",
+      "importance": -0.9337977317704766
+    },
+    {
+      "feature": "cat__OnlineSecurity_Yes",
+      "importance": -0.8048286577479169
+    },
+    {
+      "feature": "cat__TechSupport_Yes",
+      "importance": -0.7385260021583963
+    },
+    {
+      "feature": "cat__Dependents_Yes",
+      "importance": -0.6743699607962992
+    },
+    {
+      "feature": "cat__Partner_Yes",
+      "importance": -0.6405019499021313
+    },
+    {
+      "feature": "cat__OnlineBackup_Yes",
+      "importance": -0.6086730579853918
+    },
+    {
+      "feature": "cat__PaymentMethod_Credit card (automatic)",
+      "importance": -0.5674647838856995
+    },
+    {
+      "feature": "cat__DeviceProtection_Yes",
+      "importance": -0.5148568626797736
+    },
+    {
+      "feature": "cat__InternetService_DSL",
+      "importance": -0.44546305420733273
+    },
+    {
+      "feature": "num__MonthlyCharges",
+      "importance": -0.43543378437620867
+    },
+    {
+      "feature": "cat__PaperlessBilling_No",
+      "importance": -0.4347934218401337
+    },
+    {
+      "feature": "cat__Contract_One year",
+      "importance": -0.2330883499486165
+    },
+    {
+      "feature": "cat__PaymentMethod_Mailed check",
+      "importance": -0.21858005247668683
+    },
+    {
+      "feature": "cat__PaymentMethod_Bank transfer (automatic)",
+      "importance": -0.20367883805029427
+    }
+  ]
+}
